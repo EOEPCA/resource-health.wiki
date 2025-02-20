@@ -147,6 +147,8 @@ python3 -m http.server 8080 -d /some/safe/directory/
 ```
 and then accessing the route you set up earlier (e.g. `resource-health.apx.develop.eoepca.org/tmpservice`).
 
+## Step five: Closing the tunnel
+
 Once you exit the ssh session
 ```
 Welcome to OpenSSH Server
