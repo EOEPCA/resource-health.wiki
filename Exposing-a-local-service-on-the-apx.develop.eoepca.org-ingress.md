@@ -143,7 +143,7 @@ which you can simply let sit (until you are done).
 
 You can test the setup by running something like
 ```
-python3 -m http.server 8080
+python3 -m http.server 8080 -d /some/safe/directory/
 ```
 and then accessing the route you set up earlier (e.g. `resource-health.apx.develop.eoepca.org/tmpservice`).
 
